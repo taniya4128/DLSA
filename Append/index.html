@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+  
+
+  <style>
+  .slider-container {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .slider-wrapper {
+    display: flex;
+    transition: transform 0.7s ease-in-out;
+    width: 100%;
+    height: 100%;
+  }
+
+  .slide {
+    flex: 0 0 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.5s, opacity 0.5s;
+    opacity: 0.6;
+    transform: scale(0.95);
+  }
+
+  .slide img {
+    width: 100%;
+    height: 80vh;
+    object-fit: cover;
+    transition: transform 0.5s, box-shadow 0.5s;
+  }
+
+  .slide.active {
+    opacity: 1;
+    transform: scale(1);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+  }
+
+  .description {
+    margin-top: 15px;
+    font-size: 1.2rem;
+    color: #333;
+    text-align: center;
+    width: 80%;
+  }
+
+  .arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 3rem;
+    background: rgba(0,0,0,0.5);
+    color: #fff;
+    width: 60px;
+    height: 60px;
+    text-align: center;
+    line-height: 60px;
+    border-radius: 50%;
+    cursor: pointer;
+    user-select: none;
+    z-index: 10;
+    transition: background 0.3s;
+  }
+
+  .arrow:hover {
+    background: rgba(0,0,0,0.3);
+  }
+
+  .arrow.left {
+    left: 20px;
+  }
+
+  .arrow.right {
+    right: 20px;
+  }
+
+  @media(max-width:768px){
+    .description{
+      font-size: 1rem;
+      width: 90%;
+    }
+    .arrow{
+      font-size:2rem;
+      width:50px;
+      height:50px;
+      line-height:50px;
+    }
+  }
+
+  </style>
+  <!-- =======================================================
+  * Template Name: Append
+  * Template URL: https://bootstrapmade.com/append-bootstrap-website-template/
+  * Updated: Aug 07 2024 with Bootstrap v5.3.3
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container-fluid position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+        <!-- <img src="assets/img/logo.png" alt=""> -->
+        <h1 class="sitename">District Legal Services Authority </h1><span>.</span>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html#hero" class="active">Home</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="index.html#portfolio">Photos</a></li>
+          <li><a href="index.html#team">Team</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <a class="btn-getstarted" href="index.html#about">Get Started</a>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section dark-background">
+
+      <img src="assets/img/1 picture.jpg" alt="" data-aos="fade-in">
+
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-10">
+            <h2 data-aos="fade-up" data-aos-delay="100">Welcome to Our Website</h2>
+            <p data-aos="fade-up" data-aos-delay="200">DLSA Tehri Garhwal works to provide free legal aid, ensure justice for all, and promote legal awareness in the Tehri Garhwal district.
+</p>
+          </div>
+      </div>
+
+    </section><!-- /Hero Section -->
+
+  
+    <!-- About Section -->
+    <section id="about" class="about section light-background">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row align-items-xl-center gy-5">
+
+          <div class="col-xl-5 content">
+            <h3>About Us</h3>
+            <h2>Article 39A and Legal Services in India</h2>
+            <p>Article 39A of the Constitution ensures equal justice and free legal aid for all, especially those who cannot afford it. To implement this, the Legal Services Authorities Act, 1987 established a nationwide network, including the National, State, High Court, and District Legal Services Authorities, promoting “Access to Justice for All.” The Uttarakhand State Legal Services Authority, formed on March 20, 2002, operates from the High Court, Nainital, with the Chief Justice as Patron-in-Chief, the Senior Judge as Executive Chairman, and a Member Secretary to ensure free and accessible legal services statewide.</p>
+            <a href="#" class="read-more"><span>Read More</span><i class="bi bi-arrow-right"></i></a>
+          </div>
+
+          <div class="col-xl-7">
+            <div class="row gy-4 icon-boxes">
+
+              <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+                <div class="icon-box">
+                  <i class="bi bi-buildings"></i>
+                  <h3>DLSA resolves property disputes through free legal aid and Lok Adalats.</h3>
+                  <p>DLSA also handles legal aid and dispute resolution related to land, building, and property matters, helping citizens settle ownership, tenancy, and property conflicts through Lok Adalats and legal counseling.</p>
+                </div>
+              </div> <!-- End Icon Box -->
+
+              <div class="col-md-6" data-aos="fade-up" data-aos-delay="300">
+                <div class="icon-box">
+                  <i class="bi bi-buildings"></i>
+                  <h3>DLSA provides legal aid in jails and women’s shelters.</h3>
+                  <p>DLSA visits jails and women’s shelters to provide legal assistance, guidance, and support to inmates or residents, ensuring they know their rights and can access justice.
+</p>
+                </div>
+              </div> <!-- End Icon Box -->
+
+              <div class="col-md-6" data-aos="fade-up" data-aos-delay="400">
+                <div class="icon-box">
+                  <i class="bi bi-command"></i>
+                  <h3>Madhyastha (Mediation)</h3>
+                  <p>Madhyastha (Mediation) is a process where DLSA helps parties resolve disputes amicably without going to court.</p>
+                </div>
+              </div> <!-- End Icon Box -->
+
+              <div class="col-md-6" data-aos="fade-up" data-aos-delay="500">
+                <div class="icon-box">
+                  <i class="bi bi-graph-up-arrow"></i>
+                  <h3>Providing free legal aid.</h3>
+                  <p>It means offering legal assistance at no cost to those who cannot afford a lawyer, ensuring they can access justice and understand their rights.
+</p>
+                </div>
+              </div> <!-- End Icon Box -->
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </section><!-- /About Section -->
+
+    <!-- Stats Section -->
+    <section id="stats" class="stats section dark-background">
+
+      <img src="assets/img/2picture.jpg" alt="" data-aos="fade-in">
+
+      <div class="container position-relative" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-3 col-md-6">
+            <div class="stats-item text-center w-100 h-100">
+              <span data-purecounter-start="0" data-purecounter-end="1000" data-purecounter-duration="1" class="purecounter"></span>
+              <p>Clients</p>
+            </div>
+          </div><!-- End Stats Item -->
+
+          <div class="col-lg-3 col-md-6">
+            <div class="stats-item text-center w-100 h-100">
+              <span data-purecounter-start="0" data-purecounter-end="978" data-purecounter-duration="1" class="purecounter"></span>
+              <p>Solved</p>
+            </div>
+          </div><!-- End Stats Item -->
+
+          <div class="col-lg-3 col-md-6">
+            <div class="stats-item text-center w-100 h-100">
+              <span data-purecounter-start="0" data-purecounter-end="1453" data-purecounter-duration="1" class="purecounter"></span>
+              <p>Hours Of Support</p>
+            </div>
+          </div><!-- End Stats Item -->
+
+          <div class="col-lg-3 col-md-6">
+            <div class="stats-item text-center w-100 h-100">
+              <span data-purecounter-start="0" data-purecounter-end="150" data-purecounter-duration="1" class="purecounter"></span>
+              <p>Workers</p>
+            </div>
+          </div><!-- End Stats Item -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Stats Section -->
+
+    <!-- Services Section -->
+    <section id="services" class="services section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Services</h2>
+        <p>The services of DLSA (District Legal Services Authority) include:t</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-6 " data-aos="fade-up" data-aos-delay="100">
+            <div class="service-item d-flex">
+              <div class="icon flex-shrink-0"><i class="bi bi-briefcase"></i></div>
+              <div>
+                <h4 class="title"><a href="services-details.html" class="stretched-link">Free Legal Aid</a></h4>
+                <p class="description">Providing legal assistance to the poor, marginalized, women, children, and differently-abled.</p>
+              </div>
+            </div>
+          </div>
+          <!-- End Service Item -->
+
+          <div class="col-lg-6 " data-aos="fade-up" data-aos-delay="200">
+            <div class="service-item d-flex">
+              <div class="icon flex-shrink-0"><i class="bi bi-card-checklist"></i></div>
+              <div>
+                <h4 class="title"><a href="services-details.html" class="stretched-link">Lok Adalats</a></h4>
+                <p class="description">Organizing alternative dispute resolution sessions for quick and amicable settlements.</p>
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-6 " data-aos="fade-up" data-aos-delay="300">
+            <div class="service-item d-flex">
+              <div class="icon flex-shrink-0"><i class="bi bi-bar-chart"></i></div>
+              <div>
+                <h4 class="title"><a href="services-details.html" class="stretched-link">Legal Awareness Programs</a></h4>
+                <p class="description">Educating people about their rights and the law.</p>
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-6 " data-aos="fade-up" data-aos-delay="400">
+            <div class="service-item d-flex">
+              <div class="icon flex-shrink-0"><i class="bi bi-binoculars"></i></div>
+              <div>
+                <h4 class="title"><a href="services-details.html" class="stretched-link">Mediation</a></h4>
+                <p class="description">Helping parties resolve disputes outside court through mutual agreement.</p>
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-6 " data-aos="fade-up" data-aos-delay="500">
+            <div class="service-item d-flex">
+              <div class="icon flex-shrink-0"><i class="bi bi-brightness-high"></i></div>
+              <div>
+                <h4 class="title"><a href="services-details.html" class="stretched-link">Visits to Jails and Women’s Shelters</a></h4>
+                <p class="description">Offering legal guidance and support to inmates and residents.</p>
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-6 " data-aos="fade-up" data-aos-delay="600">
+            <div class="service-item d-flex">
+              <div class="icon flex-shrink-0"><i class="bi bi-calendar4-week"></i></div>
+              <div>
+                <h4 class="title"><a href="services-details.html" class="stretched-link">Support in Land and Property Disputes</a></h4>
+                <p class="description">Assisting citizens in resolving ownership or tenancy conflicts.</p>
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Services Section -->
+
+    <!-- Features Section -->
+    <section id="features" class="features section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Features</h2>
+        <p>The two most important features of DLSA are:</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4 align-items-center features-item">
+          <div class="col-lg-5 order-2 order-lg-1" data-aos="fade-up" data-aos-delay="200">
+            <h3>Free legal aid</h3>
+            <p>
+             Free legal aid is a service provided by DLSA to ensure that every individual, especially the poor, marginalized, women, children, and differently-abled, can access justice regardless of their financial condition. It includes providing lawyers, legal advice, and assistance in filing cases, so that people who cannot afford legal services are not deprived of their rights. This helps reduce inequality in the legal system and ensures that justice is accessible and fair for all, preventing exploitation and empowering citizens to defend their rights effectively.
+
+            </p>
+          </div>
+          <div class="col-lg-7 order-1 order-lg-2 d-flex align-items-center" data-aos="zoom-out" data-aos-delay="100">
+            <div class="image-stack">
+              <img src="assets/img/3picture.jpg" alt="" class="stack-front">
+            </div>
+          </div>
+        </div><!-- Features Item -->
+
+        <div class="row gy-4 align-items-stretch justify-content-between features-item ">
+          <div class="col-lg-6 d-flex align-items-center features-img-bg" data-aos="zoom-out">
+            <img src="assets/img/4picture.webp" class="img-fluid" alt="">
+          </div>
+          <div class="col-lg-5 d-flex justify-content-center flex-column" data-aos="fade-up">
+            <h3>Lok Adalats</h3>
+            <p>Lok Adalats are an important mechanism in India for providing quick, cost-effective, and amicable resolution of disputes outside the traditional court system. The term “Lok Adalat” literally means “People’s Court”, and it was introduced under the Legal Services Authorities Act, 1987 to promote access to justice for all, especially for those who cannot afford lengthy legal proceedings.</p>
+            <ul>
+              <li><i class="bi bi-check"></i> <span>Lok Adalats serve as a forum where civil and certain criminal disputes can be resolved through compromise or mutual settlement rather than prolonged litigation.</span></li>
+              <li><i class="bi bi-check"></i><span> Cases are heard and resolved quickly, avoiding the delays common in regular courts</span></li>
+              <li><i class="bi bi-check"></i> <span>No court fees are charged for cases decided in Lok Adalats, and if a case pending in a regular court is settled here, the fees already paid are refunded.</span>.</li>
+              <li><i class="bi bi-check"></i> <span>Parties participate willingly and agree to the settlement; the decisions are binding and enforceable like a civil court decree</span>.</li>
+              <li><i class="bi bi-check"></i> <span>They handle civil disputes, family matters, land and property disputes, bank recovery cases, and certain compoundable criminal cases.</span>.</li>
+            </ul>
+          </div>
+        </div><!-- Features Item -->
+
+      </div>
+
+    </section><!-- /Features Section -->
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Photos</h2>
+        <p>DLSA Photos typically showcase the various activities</p>
+      </div><!-- End Section Title -->
+
+     <div class="slider-container">
+  <div class="slider-wrapper">
+    <div class="slide">
+      <img src="assets/img/1 picture.jpg" alt="Image 1">
+      <div class="description">DLSA Awareness Campaign in Tehri Garhwal</div>
+    </div>
+    <div class="slide">
+      <img src="assets/img/2picture.jpg" alt="Image 2">
+      <div class="description">Free Legal Aid Session for Citizens</div>
+    </div>
+    <div class="slide">
+      <img src="assets/img/10.png" alt="Image 3">
+      <div class="description">Lok Adalat Session Resolving Property Disputes</div>
+    </div>
+    <div class="slide">
+      <img src="assets/img/3picture.jpg" alt="Image 4">
+      <div class="description">Visit to Women’s Shelter for Legal Support</div>
+    </div>
+    <div class="slide">
+      <img src="assets/img/7.jpg" alt="Image 5">
+      <div class="description">Community Outreach Program in Rural Areas</div>
+    </div>
+    <div class="slide">
+      <img src="assets/img/2picture.jpg" alt="Image 6">
+      <div class="description">Legal Awareness Seminar for Students</div>
+    </div>
+    <div class="slide">
+      <img src="assets/img/7.jpg" alt="Image 7">
+      <div class="description">Free Legal Counseling Session</div>
+    </div>
+    <div class="slide">
+      <img src="assets/img/8.jpg" alt="Image 8">
+      <div class="description">Land Dispute Resolution through Lok Adalat</div>
+    </div>
+    <div class="slide">
+      <img src="assets/img/9.jpg" alt="Image 9">
+      <div class="description">Staff Meeting and Training Program</div>
+    </div>
+    <div class="slide">
+      <img src="assets/img/10.png" alt="Image 10">
+      <div class="description">Celebrating Legal Awareness Week</div>
+    </div>
+  </div>
+
+  <div class="arrow left">&#10094;</div>
+  <div class="arrow right">&#10095;</div>
+</div>
+
+    </section><!-- /Portfolio Section -->
+
+    <!-- Faq Section -->
+    <section id="faq" class="faq section">
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="content px-xl-5">
+              <h3><span>Frequently Asked </span><strong>Questions</strong></h3>
+              <p>
+                Here’s a list of important questions related to DLSA along with why each question is important:
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-8" data-aos="fade-up" data-aos-delay="200">
+
+            <div class="faq-container">
+              <div class="faq-item faq-active">
+                <h3><span class="num">1.</span> <span>What is DLSA and what are its main objectives?</span></h3>
+                <div class="faq-content">
+                  <p>Importance: This is fundamental to understand the role of DLSA in providing free legal aid, promoting justice, and raising legal awareness.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3><span class="num">2.</span> <span>What is the role of Lok Adalats in DLSA?</span></h3>
+                <div class="faq-content">
+                  <p>Importance: Shows the alternative dispute resolution mechanism and how it reduces the burden on courts..</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3><span class="num">3.</span> <span>Why are jail and women’s shelter visits by DLSA important?</span></h3>
+                <div class="faq-content">
+                  <p>Importance: Explains inclusivity of justice and the role of DLSA in supporting marginalized populations.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3><span class="num">4.</span> <span>What services does DLSA provide?</span></h3>
+                <div class="faq-content">
+                  <p>DLSA provides **free legal aid, Lok Adalats for dispute resolution, mediation, legal awareness programs, help in property disputes, and support for women and prisoners, ensuring justice is accessible to all.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3><span class="num">5.</span> <span>How can I apply for legal aid?</span></h3>
+                <div class="faq-content">
+                  <p>You can apply for legal aid by **visiting your DLSA office**, filling out an application with your case details and eligibility proof, after which a lawyer or assistance will be provided.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Faq Section -->
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Contact</h2>
+        <p>You can contact DLSA Tehri Garhwal via their office, phone, or official website for legal assistance and inquiries.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-6">
+
+            <div class="row gy-4">
+              <div class="col-md-6">
+                <div class="info-item" data-aos="fade" data-aos-delay="200">
+                  <i class="bi bi-geo-alt"></i>
+                  <h3>Address</h3>
+                  <p>DISTRICT LEGAL SERVICES AUTHORITY, COURT COMPOUND NEW TEHRI</p>
+                  <p>TEHRI GARHWAL</p>
+                </div>
+              </div><!-- End Info Item -->
+
+              <div class="col-md-6">
+                <div class="info-item" data-aos="fade" data-aos-delay="300">
+                  <i class="bi bi-telephone"></i>
+                  <h3>Call Us</h3>
+                  <p>+91 01376233424</p>
+                  <p>+91 9411558363</p>
+                </div>
+              </div><!-- End Info Item -->
+
+              <div class="col-md-6">
+                <div class="info-item" data-aos="fade" data-aos-delay="400">
+                  <i class="bi bi-envelope"></i>
+                  <h3>Email Us</h3>
+                  <p>dlsanewtehri.com</p>
+                </div>
+              </div><!-- End Info Item -->
+
+              <div class="col-md-6">
+                <div class="info-item" data-aos="fade" data-aos-delay="500">
+                  <i class="bi bi-clock"></i>
+                  <h3>Open Hours</h3>
+                  <p>Monday - Friday</p>
+                  <p>9:00AM - 05:00PM</p>
+                </div>
+              </div><!-- End Info Item -->
+
+            </div>
+
+          </div>
+
+          <div class="col-lg-6">
+            <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
+              <div class="row gy-4">
+
+                <div class="col-md-6">
+                  <input type="text" name="name" class="form-control" placeholder="Your Name" required="">
+                </div>
+
+                <div class="col-md-6 ">
+                  <input type="email" class="form-control" name="email" placeholder="Your Email" required="">
+                </div>
+
+                <div class="col-12">
+                  <input type="text" class="form-control" name="subject" placeholder="Subject" required="">
+                </div>
+
+                <div class="col-12">
+                  <textarea class="form-control" name="message" rows="6" placeholder="Message" required=""></textarea>
+                </div>
+
+                <div class="col-12 text-center">
+                  <div class="loading">Loading</div>
+                  <div class="error-message"></div>
+                  <div class="sent-message">Your message has been sent. Thank you!</div>
+
+                  <button type="submit">Send Message</button>
+                </div>
+
+              </div>
+            </form>
+          </div><!-- End Contact Form -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Contact Section -->
+
+  </main>
+
+  <footer id="footer" class="footer position-relative light-background">
+
+    <div class="container footer-top">
+      <div class="row gy-4">
+        <div class="col-lg-5 col-md-12 footer-about">
+          <a href="index.html" class="logo d-flex align-items-center">
+            <span class="sitename">District Legal Services Authority</span>
+          </a>
+          <p>The District Legal Services Authority (DLSA), Tehri Garhwal is a government body established under the Legal Services Authorities Act, 1987 to ensure access to justice for all, especially for the poor, women, children, and marginalized groups.</p>
+          
+        </div>
+
+        <div class="col-lg-2 col-6 footer-links">
+          <h4>Useful Links</h4>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About us</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Terms of service</a></li>
+            <li><a href="#">Privacy policy</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-6 footer-links">
+          <h4>Our Services</h4>
+          <ul>
+            <li>Free Legal Aid</li>
+            <li>Mediation (Madhyastha)</li>
+            <li>Legal Awareness Programs</li>
+            <li>Lok Adalats</li>
+            <li>Visits to Jails and Women’s Shelters</li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-12 footer-contact text-center text-md-start">
+          <h4>Contact Us</h4>
+          <p>DISTRICT LEGAL SERVICE AUTHORITY, COURT COMPOUND NEW TEHRI,</p>
+          <p>TEHRI GARHWAL</p>
+          <p>Uttarakhand</p>
+          <p class="mt-4"><strong>Phone:</strong>01376233424<span></span></p>
+          <p><strong>Email:</strong> <span>dlsanewtehri@gmail.com</span></p>
+        </div>
+
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+<script>
+  const slides = document.querySelectorAll('.slide');
+  const wrapper = document.querySelector('.slider-wrapper');
+  const leftArrow = document.querySelector('.arrow.left');
+  const rightArrow = document.querySelector('.arrow.right');
+
+  let currentIndex = 0;
+
+  function updateSlider(){
+    slides.forEach(slide => slide.classList.remove('active'));
+    slides[currentIndex].classList.add('active');
+    const offset = -currentIndex * 100;
+    wrapper.style.transform = `translateX(${offset}%)`;
+  }
+
+  leftArrow.addEventListener('click', ()=>{
+    currentIndex--;
+    if(currentIndex < 0) currentIndex = slides.length - 1;
+    updateSlider();
+  });
+
+  rightArrow.addEventListener('click', ()=>{
+    currentIndex++;
+    if(currentIndex > slides.length - 1) currentIndex = 0;
+    updateSlider();
+  });
+
+  // Auto-slide every 4 seconds
+  setInterval(()=>{
+    currentIndex++;
+    if(currentIndex > slides.length - 1) currentIndex = 0;
+    updateSlider();
+  },4000);
+
+  updateSlider();
+</script>
+
+</body>
+
+</html>
